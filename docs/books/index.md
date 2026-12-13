@@ -35,3 +35,10 @@ Scott H. Young’s twelve maxims explore how to find good examples, design produ
 
 - [Introduction, twelve chapters and conclusion](./get-better-at-anything/index.md#chapters)
 - [Techniques, stories and research](./get-better-at-anything/topics/field-guide.md)
+
+## [How We Learn](./how-we-learn/index.md)
+
+Benedict Carey explores how forgetting, context, breaks, varied practice and sleep influence what we remember and how we solve problems.
+
+- [Chapter notes and eleven practical questions](./how-we-learn/index.md#chapters)
+- [Story and research index, practice guide and three-book comparison](./how-we-learn/topics/field-guide.md)
