@@ -21,3 +21,10 @@ A filtered summary of Cal Newport’s book on digital reward loops, the 30-day d
 ## [The Molecule of More](./the-molecule-of-more/index.md)
 
 A chapter-by-chapter overview of Daniel Z. Lieberman and Michael E. Long’s book on anticipation, wanting, creativity, and present enjoyment.
+
+## [Make It Stick](./make-it-stick/index.md)
+
+Peter C. Brown, Henry L. Roediger III, and Mark A. McDaniel explore why practice that feels slow can produce learning that lasts.
+
+- [Eight chapter summaries](./make-it-stick/index.md#chapters)
+- [Find a technique, study, or story](./make-it-stick/topics/field-guide.md)

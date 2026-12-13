@@ -3,7 +3,7 @@ layout: home
 
 hero:
   name: Dopamine Content
-  text: Reading notes on habits and enjoyment
+  text: Reading notes on learning, habits, and enjoyment
   tagline: Read a book chapter by chapter or follow a topic across its chapters.
   actions:
     - theme: brand
