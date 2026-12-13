@@ -49,3 +49,11 @@ Daniel T. Willingham explores what makes a problem satisfying, why background kn
 
 - [Introduction, nine chapters and conclusion](./why-dont-students-like-school/index.md#chapters)
 - [Teaching guide, research index and four-book comparison](./why-dont-students-like-school/topics/field-guide.md)
+
+## [The ABCs of How We Learn](./the-abcs-of-how-we-learn/index.md)
+
+Daniel L. Schwartz, Jessica M. Tsang and Kristen P. Blair explore 26 approaches to learning, from analogy and belonging to self-efficacy and sleep.
+
+- [Introduction and A–Z chapter notes](./the-abcs-of-how-we-learn/index.md#chapters)
+- [Choose an approach by the learning problem](./the-abcs-of-how-we-learn/topics/field-guide.md)
+- [Stories, demonstrations and research](./the-abcs-of-how-we-learn/topics/research.md)
