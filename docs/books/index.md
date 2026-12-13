@@ -42,3 +42,10 @@ Benedict Carey explores how forgetting, context, breaks, varied practice and sle
 
 - [Chapter notes and eleven practical questions](./how-we-learn/index.md#chapters)
 - [Story and research index, practice guide and three-book comparison](./how-we-learn/topics/field-guide.md)
+
+## [Why Don’t Students Like School?](./why-dont-students-like-school/index.md)
+
+Daniel T. Willingham explores what makes a problem satisfying, why background knowledge supports reasoning and how teachers can design assignments that direct attention toward the intended idea.
+
+- [Introduction, nine chapters and conclusion](./why-dont-students-like-school/index.md#chapters)
+- [Teaching guide, research index and four-book comparison](./why-dont-students-like-school/topics/field-guide.md)
