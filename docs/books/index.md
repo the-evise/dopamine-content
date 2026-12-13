@@ -28,3 +28,10 @@ Peter C. Brown, Henry L. Roediger III, and Mark A. McDaniel explore why practice
 
 - [Eight chapter summaries](./make-it-stick/index.md#chapters)
 - [Find a technique, study, or story](./make-it-stick/topics/field-guide.md)
+
+## [Get Better at Anything](./get-better-at-anything/index.md)
+
+Scott H. Young’s twelve maxims explore how to find good examples, design productive practice and learn from feedback when results are hard to interpret.
+
+- [Introduction, twelve chapters and conclusion](./get-better-at-anything/index.md#chapters)
+- [Techniques, stories and research](./get-better-at-anything/topics/field-guide.md)
